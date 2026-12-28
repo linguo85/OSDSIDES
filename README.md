@@ -9,5 +9,5 @@ DSIDES (Decision Support in the Design of Engineering Systems) is an open-source
 DSIDES was first implemented in Fortran. This Python version was recently released. All researchers are welcome to use this open-source tool and contribute to its evolution.
 
 
-Here is a YouTube tutorial on how to formulate a problem using cDSP with the Fortran version of DSIDES (https://www.youtube.com/watch?v=tUpVC97Y1L8). It introduces some of the basic terms used by DSIDES. How to formulate a problem with the Python version will be explained in the user manual and video tutorials under the main directory.  
+Here is a YouTube tutorial on how to formulate a problem using cDSP with the Fortran version of DSIDES (https://www.youtube.com/watch?v=tUpVC97Y1L8). It introduces some of the basic terms used by DSIDES. How to formulate a problem with the Python version is explained in the user manual and video tutorials under the main directory.  
 
