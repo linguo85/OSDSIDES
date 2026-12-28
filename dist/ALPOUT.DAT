@@ -1,0 +1,65 @@
+
+============================================================
+OUTPUT FROM MODULE ALPCTL (Python translation)
+============================================================
+[ALPCTL] max_cycles=50  NADREM=20  DELREM=0.0005  LADAP=True  LADREM=False  stop_tol=0.0005
+
+
+============================================================
+OUTPUT FROM MODULE ALPMOD (Python translation)
+============================================================
+
+[ALPMOD] cycle 1/50
+  X1 CONDEV=0.0  DEVFUN[1]=0.6124999999999999
+  X1 vars: [2, 24, 2]
+  X2(proposed) CONDEV=0.0  DEVFUN[1]=0.12591156225536995
+  X2 vars: [0.25, 11.75, 24.4703]
+  LIN: admissible=0  modified=0  new=0
+  ADREMO skipped (LADREM=False)
+  Xnew CONDEV=0.0  DEVFUN[1]=0.12591156225536995
+  Xnew vars: [0.25, 11.75, 24.4703]
+[ALPMOD] cycle 2/50
+  X1 CONDEV=0.0  DEVFUN[1]=0.12591156225536995
+  X1 vars: [0.25, 11.75, 24.4703]
+  X2(proposed) CONDEV=0.0  DEVFUN[1]=0.07590299653627558
+  X2 vars: [0.25, 11.75, 36]
+  LIN: admissible=0  modified=0  new=0
+  ADREMO skipped (LADREM=False)
+  Xnew CONDEV=0.0  DEVFUN[1]=0.07590299653627558
+  Xnew vars: [0.25, 11.75, 36]
+[ALPMOD] cycle 3/50
+  X1 CONDEV=0.0  DEVFUN[1]=0.07590299653627558
+  X1 vars: [0.25, 11.75, 36]
+  X2(proposed) CONDEV=0.0  DEVFUN[1]=0.07590299653627558
+  X2 vars: [0.25, 11.75, 36]
+  LIN: admissible=0  modified=0  new=0
+  ADREMO skipped (LADREM=False)
+  Xnew CONDEV=0.0  DEVFUN[1]=0.07590299653627558
+  Xnew vars: [0.25, 11.75, 36]
+[ALPMOD] cycle 4/50
+  X1 CONDEV=0.0  DEVFUN[1]=0.07590299653627558
+  X1 vars: [0.25, 11.75, 36]
+  X2(proposed) CONDEV=0.0  DEVFUN[1]=0.07590299653627558
+  X2 vars: [0.25, 11.75, 36]
+  LIN: admissible=0  modified=0  new=0
+  ADREMO skipped (LADREM=False)
+  Xnew CONDEV=0.0  DEVFUN[1]=0.07590299653627558
+  Xnew vars: [0.25, 11.75, 36]
+[ALPMOD] cycle 5/50
+  X1 CONDEV=0.0  DEVFUN[1]=0.07590299653627558
+  X1 vars: [0.25, 11.75, 36]
+  X2(proposed) CONDEV=0.0  DEVFUN[1]=0.07590299653627558
+  X2 vars: [0.25, 11.75, 36]
+  LIN: admissible=0  modified=0  new=0
+  ADREMO skipped (LADREM=False)
+  Xnew CONDEV=0.0  DEVFUN[1]=0.07590299653627558
+  Xnew vars: [0.25, 11.75, 36]
+[ALPMOD] stop: CONVER satisfied (LCONSV and LCONDF true)
+
+[ALPMOD] best found:
+  CONDEV=0.0  DEVFUN[1]=0.07590299653627558
+------------------------------------------------------------
+
+[ALPCTL] final best:
+  CONDEV=0.0  DEVFUN[1]=0.07590299653627558
+------------------------------------------------------------

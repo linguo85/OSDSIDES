@@ -1,0 +1,17 @@
+Problem Title
+    Design of a Pressure Vessel                                                 
+3 4    = NDESV, NDEVAR
+2 0 2    = nnlinq, nnlequ, nnlgoa
+1    = nmpri
+1    = Total number of iterations performed
+thick 0.25 2    : Bounds on variable 1
+rad 6 24    : Bounds on variable 2
+length 0 48    : Bounds on variable 3
+DEVR1    = Name of deviation variable 1
+DEVR2    = Name of deviation variable 2
+DEVR3    = Name of deviation variable 3
+DEVR4    = Name of deviation variable 4
+sphstr    = Name of nonlinear constraint 1
+cylstr    = Name of nonlinear constraint 2
+maxvol    = Name of nonlinear goal 1
+minthi    = Name of nonlinear goal 2
