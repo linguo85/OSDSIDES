@@ -1,0 +1,55 @@
+PTITLE  : Problem Title
+    Decoupling point of a SC                                                
+
+NUMSYS  : Number of system variables
+    6    0    6
+
+SYSVAR   : System variable information
+Mrls  1      7000       9997       8600
+Mrlsm  2      7000       9997       9900
+Mrlm  3      7000       9997       7500
+Mrlmr  4      7000       9997       9990
+Mrlr  5      7000       9997       8650
+Mrlrc  6      7000       9997       7790
+SRM   7     0       0       0
+SFG   8     0       0       0
+MRM   9     0       0       0
+MFG   10    0       0       0 
+RRM   11    0       0       0
+RFG   12    1       1       1
+  
+NUMCAG  : Number of constraints and goals
+    1    2     0    0    3
+LINCON  : Linear constraints
+DPPT 6 :  Ensure only one decoupling point
+	(7,1) (8,1) (9,1) (10,1) (11,1) (12,1)
+== 1 
+
+DEVFUN  : Deviation function
+   1    : level
+   1 3  : level 1, 3 terms
+  (-1,1) (-2,0) (3,0)
+  
+STOPCR  : Stopping criteria
+1  0  10  0.1  0.1
+
+NLINCO  : Names of nonlinear constraints
+slbtml  1 : service level bottom line
+promin  2 : profit min
+
+NLINGO  : Names of the nonlinerar goals
+profit 1  : max profit
+sevlev 2  : max service level
+varian 3  : min variance of reliabilities
+
+
+ALPOUT   : Input/output Control
+     1   1   1   1   1   1   1   1  1  1
+
+USRMOD  : Input/Output flags
+    1   0   0   0
+
+OPTIMP  : Optimization parameters
+    -0.05   0.5  0.2
+
+ENDPRB  : Stop reading the data file at this point

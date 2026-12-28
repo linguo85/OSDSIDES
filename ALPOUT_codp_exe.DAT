@@ -1,0 +1,65 @@
+
+============================================================
+OUTPUT FROM MODULE ALPCTL (Python translation)
+============================================================
+[ALPCTL] max_cycles=10  NADREM=20  DELREM=0.1  LADAP=True  LADREM=False  stop_tol=0.1
+
+
+============================================================
+OUTPUT FROM MODULE ALPMOD (Python translation)
+============================================================
+
+[ALPMOD] cycle 1/10
+  X1 CONDEV=0.0  DEVFUN[1]=0.8334810273774015
+  X1 vars: [8600, 9900, 7500, 9990, 8650, ...]
+  X2(proposed) CONDEV=0.0  DEVFUN[1]=0.5430099704111728
+  X2 vars: [9997, 9997, 9997, 9997, 9997, ...]
+  LIN: admissible=0  modified=0  new=0
+  ADREMO skipped (LADREM=False)
+  Xnew CONDEV=0.0  DEVFUN[1]=0.5430099704111728
+  Xnew vars: [9997, 9997, 9997, 9997, 9997, ...]
+[ALPMOD] cycle 2/10
+  X1 CONDEV=0.0  DEVFUN[1]=0.5430099704111728
+  X1 vars: [9997, 9997, 9997, 9997, 9997, ...]
+  X2(proposed) CONDEV=0.0  DEVFUN[1]=0.5430099704111728
+  X2 vars: [9997, 9997, 9997, 9997, 9997, ...]
+  LIN: admissible=0  modified=0  new=0
+  ADREMO skipped (LADREM=False)
+  Xnew CONDEV=0.0  DEVFUN[1]=0.5430099704111728
+  Xnew vars: [9997, 9997, 9997, 9997, 9997, ...]
+[ALPMOD] cycle 3/10
+  X1 CONDEV=0.0  DEVFUN[1]=0.5430099704111728
+  X1 vars: [9997, 9997, 9997, 9997, 9997, ...]
+  X2(proposed) CONDEV=0.0  DEVFUN[1]=0.5430099704111728
+  X2 vars: [9997, 9997, 9997, 9997, 9997, ...]
+  LIN: admissible=0  modified=0  new=0
+  ADREMO skipped (LADREM=False)
+  Xnew CONDEV=0.0  DEVFUN[1]=0.5430099704111728
+  Xnew vars: [9997, 9997, 9997, 9997, 9997, ...]
+[ALPMOD] cycle 4/10
+  X1 CONDEV=0.0  DEVFUN[1]=0.5430099704111728
+  X1 vars: [9997, 9997, 9997, 9997, 9997, ...]
+  X2(proposed) CONDEV=0.0  DEVFUN[1]=0.5430099704111728
+  X2 vars: [9997, 9997, 9997, 9997, 9997, ...]
+  LIN: admissible=0  modified=0  new=0
+  ADREMO skipped (LADREM=False)
+  Xnew CONDEV=0.0  DEVFUN[1]=0.5430099704111728
+  Xnew vars: [9997, 9997, 9997, 9997, 9997, ...]
+[ALPMOD] cycle 5/10
+  X1 CONDEV=0.0  DEVFUN[1]=0.5430099704111728
+  X1 vars: [9997, 9997, 9997, 9997, 9997, ...]
+  X2(proposed) CONDEV=0.0  DEVFUN[1]=0.5430099704111728
+  X2 vars: [9997, 9997, 9997, 9997, 9997, ...]
+  LIN: admissible=0  modified=0  new=0
+  ADREMO skipped (LADREM=False)
+  Xnew CONDEV=0.0  DEVFUN[1]=0.5430099704111728
+  Xnew vars: [9997, 9997, 9997, 9997, 9997, ...]
+[ALPMOD] stop: CONVER satisfied (LCONSV and LCONDF true)
+
+[ALPMOD] best found:
+  CONDEV=0.0  DEVFUN[1]=0.5430099704111728
+------------------------------------------------------------
+
+[ALPCTL] final best:
+  CONDEV=0.0  DEVFUN[1]=0.5430099704111728
+------------------------------------------------------------

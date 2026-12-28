@@ -1,0 +1,29 @@
+Problem Title
+    Decoupling point of a SC                                                 
+12 6    = NDESV, NDEVAR
+2 0 3    = nnlinq, nnlequ, nnlgoa
+1    = nmpri
+1    = Total number of iterations performed
+Mrls 7000 9997    : Bounds on variable 1
+Mrlsm 7000 9997    : Bounds on variable 2
+Mrlm 7000 9997    : Bounds on variable 3
+Mrlmr 7000 9997    : Bounds on variable 4
+Mrlr 7000 9997    : Bounds on variable 5
+Mrlrc 7000 9997    : Bounds on variable 6
+SRM 0 0    : Bounds on variable 7
+SFG 0 0    : Bounds on variable 8
+MRM 0 0    : Bounds on variable 9
+MFG 0 0    : Bounds on variable 10
+RRM 0 0    : Bounds on variable 11
+RFG 1 1    : Bounds on variable 12
+DEVR1    = Name of deviation variable 1
+DEVR2    = Name of deviation variable 2
+DEVR3    = Name of deviation variable 3
+DEVR4    = Name of deviation variable 4
+DEVR5    = Name of deviation variable 5
+DEVR6    = Name of deviation variable 6
+slbtml    = Name of nonlinear constraint 1
+promin    = Name of nonlinear constraint 2
+profit    = Name of nonlinear goal 1
+sevlev    = Name of nonlinear goal 2
+varian    = Name of nonlinear goal 3

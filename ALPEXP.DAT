@@ -1,0 +1,26 @@
+Problem Title
+    Design of a Pressure Vessel                                                 
+
+3 = Number of design variables
+4 = Number of deviation variables
+2 = Number of nonlinear inequality constraints
+0 = Number of nonlinear equality constraints
+2 = Number of nonlinear goals
+1 = Number of goal priority levels
+1 = Number of iterations performed
+
+* TRACE OF DESIGN VARIABLES    (last value = FINAL SOLUTION)
+            	   thick    	   rad      	   length   
+       1    	        0.25	       11.75	          36
+       2    	        0.25	       11.75	          36
+
+* TRACE OF DEVIATION VARIABLES (last value = FINAL SOLUTION)
+            	   DEVR1    	   DEVR2    	   DEVR3    	   DEVR4    
+       1    	     0.25301	           0	           0	           0
+       2    	     0.25301	           0	           0	           0
+
+* TRACE OF OBJECTIVE FUNCTION  (last value = FINAL SOLUTION)
+            	   CONVIL   	   PLEV1    
+       1    	           0	    0.075903
+       2    	           0	    0.075903
+

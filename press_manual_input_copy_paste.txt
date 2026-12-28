@@ -1,0 +1,125 @@
+PRESS MANUAL INPUT COPY/PASTE SHEET
+
+Use this sheet while recording the manual-entry video for the DSIDES pressure vessel example.
+
+
+PROJECT SETUP
+
+Variables:
+3
+
+Nonlinear constraints:
+2
+
+Nonlinear goals:
+2
+
+
+VARIABLES TAB
+
+Name:
+thick
+Min:
+0.25
+Max:
+2.0
+Initial:
+2.0
+
+Name:
+rad
+Min:
+6.0
+Max:
+24.0
+Initial:
+24.0
+
+Name:
+length
+Min:
+0.0
+Max:
+48.0
+Initial:
+2.0
+
+
+FORMULAS TAB
+
+Name:
+DUM
+Formula:
+2*rad*thick + thick**2
+
+
+LINEAR TAB
+
+Linear constraint 1
+Name:
+maxlen
+Formula:
+2*thick + 2*rad + length
+Sign:
+<=
+Target:
+60
+
+Linear constraint 2
+Name:
+maxhei
+Formula:
+thick + rad
+Sign:
+<=
+Target:
+12
+
+Linear constraint 3
+Name:
+ratrel
+Formula:
+-5*thick + rad
+Sign:
+>=
+Target:
+0
+
+
+NONLINEAR TAB
+
+Nonlinear constraint 1
+Name:
+sphstr
+Formula:
+26000/2 - 1000*(rad + 0.5*thick)/(2*thick)
+Sign:
+>=
+Target:
+0
+
+Nonlinear constraint 2
+Name:
+cylstr
+Formula:
+26000/2 - 1000*(2*rad**2 + DUM)/DUM
+Sign:
+>=
+Target:
+0
+
+Nonlinear goal 1
+Name:
+maxvol
+Formula:
+(4*pi*rad**3/3 + pi*length*rad**2)/30000 - 1
+
+Nonlinear goal 2
+Do not paste the maxvol formula into this Name field.
+Name:
+minthi
+Formula:
+0.25/thick - 1
+
+All goal weights:
+0.3 0.7
