@@ -12,6 +12,7 @@
 Please do **not** report security vulnerabilities through public GitHub issues, discussions, or pull requests.
 
 Instead, report them privately via:
+- **Email:** anellippallil@fit.edu;lin.guo@sdsmt.edu;suhao.chen@sdsmt.edu
 - **GitHub:** Private vulnerability reporting / Security Advisories, if enabled for this repository
 
 Include as much of the following as you can:
